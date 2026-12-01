@@ -8,10 +8,10 @@
   <a href="https://t.me/mxaddons">
     <img src="https://shields.io" alt="MXADDONS Channel"/>
   </a>
-  <a href="https://t.me">
+  <a href="https://t.me/mxaddons_chat">
     <img src="https://shields.io" alt="MXADDONS Chat"/>
   </a>
-  <a href="https://t.me">
+  <a href="https://t.me/minehewew">
     <img src="https://shields.io" alt="Order Addon"/>
   </a>
 </p>
@@ -39,16 +39,16 @@ Since 2025, I've been working on developing custom addons, server systems, and g
 * 🔹 Gameplay Features
 
 #### Technologies:
-![Minecraft Bedrock](https://shields.io)
-![JavaScript](https://shields.io)
-![JSON](https://shields.io)
+![Minecraft Bedrock]()
+![JavaScript]()
+![JSON]()
 
 ---
 
 ### 🚀 Projects
 
-* 🛡️ **[MilkyAC](https://github.com)** — A custom anti-cheat addon for Minecraft Bedrock servers, designed to improve server protection and gameplay fairness.
-* 📦 **[RWCases](https://github.com)** — A custom cases addon for Minecraft Bedrock servers, featuring a case-opening system and rewards.
+* 🛡️ **[MilkyAC](https://github.com/MineheMX/MilkyAC)** — A custom anti-cheat addon for Minecraft Bedrock servers, designed to improve server protection and gameplay fairness.
+* 📦 **[RWCases](https://github.com/MineheMX/RwCases-)** — A custom cases addon for Minecraft Bedrock servers, featuring a case-opening system and rewards.
 * 🧩 **[MXADDONS](https://t.me/mxaddons)** — A development project focused on creating custom addons and solutions for Minecraft Bedrock servers.
 
 ---
