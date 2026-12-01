@@ -35,7 +35,19 @@ Technologies
 
 Projects
 
-MXADDONS — Custom addons and development solutions for Minecraft Bedrock servers.
+MilkyAC
+
+A custom anti-cheat addon for Minecraft Bedrock servers, designed to improve server protection and gameplay fairness.
+
+RWCases
+
+A custom cases addon for Minecraft Bedrock servers, featuring a case-opening system and rewards.
+
+MXADDONS
+
+A development project focused on creating custom addons, server systems and gameplay features for Minecraft Bedrock servers.
+
+---
 
 Contact
 
